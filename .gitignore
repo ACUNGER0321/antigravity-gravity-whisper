@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+config.json
+activity-snapshot.json
+hook-state.json

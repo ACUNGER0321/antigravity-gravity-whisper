@@ -1,0 +1,20 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "重力回响控制面板",
+  "description": "调节“重力系”彩蛋浓度、单项开关、猫娘小窗联动、自定义台词与实时预览",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "重力回响控制面板",
+    "views": [
+      {
+        "title": "重力回响",
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE"
+      }
+    ]
+  }
+}

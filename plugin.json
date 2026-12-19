@@ -1,0 +1,16 @@
+{
+  "name": "antigravity-gravity-whisper",
+  "displayName": "重力回响 (Gravity Whisper)",
+  "version": "1.7.0",
+  "homepage": "https://github.com/ACUNGER0321/antigravity-gravity-whisper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ACUNGER0321/antigravity-gravity-whisper.git"
+  },
+  "description": "克制而微妙的“重力系”反差互动插件：纯文字细下划线低语、全屏暗幕三档模型切换大字、开机/新会话问候语接管、6 种静默微演出、本机前台与听歌脱敏感知、对话重力语气三档联动、1:1 Windows 系统通知文案改写与猫娘挂件联动，内置 1,000+ 句重力系台词与独立右侧控制面板。",
+  "logo": "assets/logo.jpg",
+  "suggestedPrompts": [
+    "打开重力回响控制面板，调节重力浓度或试演全屏暗幕大字",
+    "查看今天的脱敏电脑活动感知与模型切换记录"
+  ]
+}

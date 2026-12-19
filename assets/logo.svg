@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="54%" r="54%">
+      <stop offset="0%" stop-color="#2a1c4d" stop-opacity="0.72"/>
+      <stop offset="58%" stop-color="#110e1c" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#09080f" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="arcGrad" x1="20%" y1="15%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#ebe5ff" stop-opacity="0.96"/>
+      <stop offset="60%" stop-color="#b99dff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#f26b85" stop-opacity="0.88"/>
+    </linearGradient>
+    <radialGradient id="orbGrad" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#cbb8ff"/>
+      <stop offset="100%" stop-color="#7c5ce6"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bgGlow)" stroke="#c8b8ff" stroke-opacity="0.16" stroke-width="2"/>
+  <ellipse cx="128" cy="144" rx="76" ry="24" transform="rotate(-14 128 144)" stroke="#c4b5fd" stroke-opacity="0.34" stroke-width="2"/>
+  <path d="M58 76 C84 156, 172 156, 198 76" stroke="url(#arcGrad)" stroke-width="9" stroke-linecap="round"/>
+  <line x1="88" y1="196" x2="168" y2="196" stroke="#f26b85" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="128" cy="146" r="15" fill="url(#orbGrad)"/>
+  <circle cx="128" cy="146" r="24" stroke="#f26b85" stroke-opacity="0.32" stroke-width="1.5"/>
+</svg>

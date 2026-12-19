@@ -1,0 +1,11 @@
+{
+  "gravity-whisper-context": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/inject-context.cjs",
+        "timeout": 5
+      }
+    ]
+  }
+}
